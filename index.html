@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Arkanoid Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <h1 class="game-title">Arkanoid Trainer</h1>
+
+    <div class="game-panel">
+      <div class="hud">
+        <div class="hud-item">Очки: <span id="score">0</span></div>
+        <div class="hud-item">Жизни: <span id="lives">3</span></div>
+        <div class="hud-item">Уровень: <span id="level">1</span></div>
+      </div>
+
+      <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+      <div class="help">
+        <p>Управление: стрелки ← → или движение мыши по области игры</p>
+        <p>Пробел — начать / продолжить игру</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
